@@ -1,0 +1,32 @@
+{
+  "name": "alfred",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "check-types": "turbo check-types",
+    "dev:native": "turbo -F native dev",
+    "dev:web": "turbo -F web dev",
+    "dev:server": "turbo -F @alfred/backend dev",
+    "dev:setup": "turbo -F @alfred/backend dev:setup",
+    "deploy": "turbo -F @alfred/infra deploy",
+    "destroy": "turbo -F @alfred/infra destroy"
+  },
+  "dependencies": {
+    "@alfred/env": "workspace:*",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@alfred/config": "workspace:*",
+    "@cloudflare/workers-types": "^4.20251213.0",
+    "turbo": "^2.6.3",
+    "typescript": "catalog:"
+  },
+  "packageManager": "pnpm@10.24.0"
+}
