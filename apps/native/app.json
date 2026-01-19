@@ -4,11 +4,35 @@
     "userInterfaceStyle": "automatic",
     "orientation": "default",
     "web": {
-      "bundler": "metro"
+      "bundler": "metro",
+      "favicon": "./assets/images/favicon.png"
     },
-    "name": "alfred",
+    "name": "Alfred",
     "slug": "alfred",
-    "plugins": ["expo-font"],
+    "icon": "./assets/images/icon.png",
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#050505"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-apple-authentication"
+    ],
+    "ios": {
+      "bundleIdentifier": "app.getalfred.mobile",
+      "usesAppleSignIn": true,
+      "icon": "./assets/images/icon.png"
+    },
+    "android": {
+      "package": "app.getalfred.mobile",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png",
+        "backgroundColor": "#050505"
+      },
+      "icon": "./assets/images/icon.png"
+    },
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true

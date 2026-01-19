@@ -9,8 +9,10 @@
     "dev:setup": "convex dev --configure --until-success"
   },
   "dependencies": {
+    "@ai-sdk/anthropic": "^3.0.15",
     "@better-auth/expo": "catalog:",
     "@convex-dev/better-auth": "catalog:",
+    "ai": "^6.0.39",
     "better-auth": "catalog:",
     "convex": "catalog:",
     "dotenv": "catalog:",
